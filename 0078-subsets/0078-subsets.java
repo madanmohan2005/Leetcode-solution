@@ -2,34 +2,34 @@ import java.util.*;
 
 class Solution {
 
-    public void getAllSubsequence(int[] nums, int index,
-                                  List<Integer> output,
-                                  List<List<Integer>> ans) {
+    public void subsetPattern(int[] nums, int i,
+                             List<Integer> ans,
+                             List<List<Integer>> output) {
 
-        // Base case
-        if (index == nums.length) {
-            ans.add(new ArrayList<>(output));
+        if (i >= nums.length) {
+            output.add(new ArrayList<>(ans));
             return;
         }
 
-        // Include
-        output.add(nums[index]);
-        getAllSubsequence(nums, index + 1, output, ans);
+        // Pick
+        ans.add(nums[i]);
+        subsetPattern(nums, i + 1, ans, output);
 
-        // Backtrack
-        output.remove(output.size() - 1);
+        // Backtrack (undo pick)
+        ans.remove(ans.size() - 1);
 
-        // Exclude
-        getAllSubsequence(nums, index + 1, output, ans);
+        // Not Pick
+        subsetPattern(nums, i + 1, ans, output);
     }
 
     public List<List<Integer>> subsets(int[] nums) {
+        int i = 0;
 
-        List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> output = new ArrayList<>();
+        List<Integer> ans = new ArrayList<>();
+        List<List<Integer>> output = new ArrayList<>();
 
-        getAllSubsequence(nums, 0, output, ans);
+        subsetPattern(nums, i, ans, output);
 
-        return ans;
+        return output;
     }
 }
