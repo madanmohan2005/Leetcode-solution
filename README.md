@@ -23,6 +23,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0239-sliding-window-maximum) |
+| [0494-target-sum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
@@ -90,6 +91,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0494-target-sum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0494-target-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -147,6 +149,7 @@
 | [0039-combination-sum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0078-subsets) |
+| [0494-target-sum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0494-target-sum) |
 ## Counting
 |  |
 | ------- |
@@ -277,4 +280,12 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/madanmohan2005/Leetcode-solution/tree/master/1004-max-consecutive-ones-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/madanmohan2005/Leetcode-solution/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
